@@ -1,0 +1,907 @@
+{
+  "US.fred.administered.DFEDTARL": {
+    "agency": "fed",
+    "feed": "Fed target",
+    "key": "target_lower",
+    "review": "review differences"
+  },
+  "US.fred.administered.DFEDTARU": {
+    "agency": "fed",
+    "feed": "Fed target",
+    "key": "target_upper",
+    "review": "review differences"
+  },
+  "US.fred.administered.IORB": {
+    "agency": "fed",
+    "feed": "Fed IORB",
+    "key": "RESBM_N.D",
+    "review": "match"
+  },
+  "US.fred.bill_secondary.1Y": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFSGFSY01_N.B",
+    "review": "match"
+  },
+  "US.fred.bill_secondary.3M": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFSGFSM03_N.B",
+    "review": "match"
+  },
+  "US.fred.bill_secondary.4W": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFSGFSW04_N.B",
+    "review": "match"
+  },
+  "US.fred.bill_secondary.6M": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFSGFSM06_N.B",
+    "review": "match"
+  },
+  "US.fred.curve.10Y": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFLGFCY10_N.B",
+    "review": "match"
+  },
+  "US.fred.curve.1M": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFLGFCM01_N.B",
+    "review": "match"
+  },
+  "US.fred.curve.1Y": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFLGFCY01_N.B",
+    "review": "match"
+  },
+  "US.fred.curve.20Y": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFLGFCY20_N.B",
+    "review": "match"
+  },
+  "US.fred.curve.2Y": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFLGFCY02_N.B",
+    "review": "match"
+  },
+  "US.fred.curve.30Y": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFLGFCY30_N.B",
+    "review": "match"
+  },
+  "US.fred.curve.3M": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFLGFCM03_N.B",
+    "review": "match"
+  },
+  "US.fred.curve.3Y": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFLGFCY03_N.B",
+    "review": "match"
+  },
+  "US.fred.curve.5Y": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFLGFCY05_N.B",
+    "review": "match"
+  },
+  "US.fred.curve.6M": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFLGFCM06_N.B",
+    "review": "match"
+  },
+  "US.fred.curve.7Y": {
+    "agency": "fed",
+    "feed": "Fed H15",
+    "key": "RIFLGFCY07_N.B",
+    "review": "match"
+  },
+  "derived_accounts:US_surplus": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "gross operating surplus",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "nominal",
+      "reference_period": null,
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "W326RC+B456RC",
+    "review": "match"
+  },
+  "fred:A713RX1Q020SBEA": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "final domestic demand",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A713RX",
+    "review": "match"
+  },
+  "fred:A955RX1Q020SBEA": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "government consumption",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A955RX",
+    "review": "match"
+  },
+  "fred:BOGZ1FA156007016Q": {
+    "agency": "fed",
+    "feed": "Fed Z1",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "household saving rate",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "rate",
+      "price_basis": "not_applicable",
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "percent"
+    },
+    "key": "FA156007016.Q",
+    "review": "match"
+  },
+  "fred:CBIC1": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "change in inventories",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A014RX",
+    "review": "match"
+  },
+  "fred:CE16OV": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "employment",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "number"
+    },
+    "key": "LNS12000000",
+    "review": "match"
+  },
+  "fred:CES0500000003": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "average earnings or average wages",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "USD per hour"
+    },
+    "key": "CES0500000003",
+    "review": "match"
+  },
+  "fred:CIVPART": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "labour force participation rate",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "rate",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "percent"
+    },
+    "key": "LNS11300000",
+    "review": "match"
+  },
+  "fred:CLF16OV": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "labour force",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "number"
+    },
+    "key": "LNS11000000",
+    "review": "match"
+  },
+  "fred:COE": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "compensation of employees",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "nominal",
+      "reference_period": null,
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A033RC",
+    "review": "match"
+  },
+  "fred:CPIAUCNS": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "consumer price index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": "1982-1984=100",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    },
+    "key": "CUUR0000SA0",
+    "review": "match"
+  },
+  "fred:CPIENGSL": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "energy consumer price index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "key": "CUSR0000SA0E",
+    "review": "match"
+  },
+  "fred:CPILFESL": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "core consumer price index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "key": "CUSR0000SA0L1E",
+    "review": "match"
+  },
+  "fred:CPIUFDSL": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "food consumer price index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "key": "CUSR0000SAF1",
+    "review": "match"
+  },
+  "fred:CUSR0000SAC": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "goods consumer price index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "key": "CUSR0000SAC",
+    "review": "match"
+  },
+  "fred:CUSR0000SAS": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "services consumer price index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "key": "CUSR0000SAS",
+    "review": "match"
+  },
+  "fred:DPI": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "household disposable income",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "nominal",
+      "reference_period": null,
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A067RC",
+    "review": "match"
+  },
+  "fred:EMRATIO": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "employment-to-population ratio",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "rate",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "percent"
+    },
+    "key": "LNS12300000",
+    "review": "match"
+  },
+  "fred:EXPGSC1": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "exports of goods and services",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A020RX",
+    "review": "match"
+  },
+  "fred:GDP": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "gross domestic product",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "nominal",
+      "reference_period": null,
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A191RC",
+    "review": "match"
+  },
+  "fred:GDPC1": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "gross domestic product",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A191RX",
+    "review": "match"
+  },
+  "fred:GDPDEF": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "GDP deflator",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": "not_applicable",
+      "reference_period": "2017",
+      "scalar_unit": null,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    },
+    "key": "A191RD",
+    "review": "match"
+  },
+  "fred:GNP": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "gross national income",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "nominal",
+      "reference_period": null,
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A001RC",
+    "review": "match"
+  },
+  "fred:IMPGSC1": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "imports of goods and services",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A021RX",
+    "review": "match"
+  },
+  "fred:INDPRO": {
+    "agency": "fed",
+    "feed": "Fed G17",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "industrial production index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    },
+    "key": "B50001",
+    "review": "review differences"
+  },
+  "fred:IPMAN": {
+    "agency": "fed",
+    "feed": "Fed G17",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "manufacturing production index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    },
+    "key": "GMF",
+    "review": "review differences"
+  },
+  "fred:IPMINE": {
+    "agency": "fed",
+    "feed": "Fed G17",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "mining production index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2022",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    },
+    "key": "G21",
+    "review": "review differences"
+  },
+  "fred:IPUTIL": {
+    "agency": "fed",
+    "feed": "Fed G17",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "utilities production index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2022",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    },
+    "key": "G2211A2",
+    "review": "review differences"
+  },
+  "fred:IQ": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "export price index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "key": "EIUIQ",
+    "review": "match"
+  },
+  "fred:IR": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "import price index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "key": "EIUIR",
+    "review": "match"
+  },
+  "fred:JTSJOL": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "job vacancies",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "number"
+    },
+    "key": "JTS000000000000000JOL",
+    "review": "match"
+  },
+  "fred:PCECC96": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "private consumption",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "DPCERX",
+    "review": "match"
+  },
+  "fred:PCEPI": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": null,
+      "concept": "private consumption deflator",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "key": "DPCERG",
+    "review": "match"
+  },
+  "fred:PNFIC1": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "nonresidential fixed investment",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A008RX",
+    "review": "match"
+  },
+  "fred:PPIACO": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "producer price index",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "key": "WPU00000000",
+    "review": "review differences"
+  },
+  "fred:PRFIC1": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "residential fixed investment",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "A011RX",
+    "review": "match"
+  },
+  "fred:QHKN628BIS": {
+    "agency": "bis",
+    "feed": "BIS",
+    "key": "bis:WS_SPP:1.0:Q.HK.N.628",
+    "review": "match"
+  },
+  "fred:QJPN628BIS": {
+    "agency": "bis",
+    "feed": "BIS",
+    "key": "bis:WS_SPP:1.0:Q.JP.N.628",
+    "review": "match"
+  },
+  "fred:QNZN628BIS": {
+    "agency": "bis",
+    "feed": "BIS",
+    "key": "bis:WS_SPP:1.0:Q.NZ.N.628",
+    "review": "match"
+  },
+  "fred:ULCNFB": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "labour cost index or unit labour cost",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "key": "PRS85006113",
+    "review": "match"
+  },
+  "fred:UNEMPLOY": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "unemployment",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "number"
+    },
+    "key": "LNS13000000",
+    "review": "match"
+  },
+  "fred:UNRATE": {
+    "agency": "bls",
+    "feed": "BLS",
+    "fields": {
+      "annualization": null,
+      "concept": "unemployment rate",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "rate",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "percent"
+    },
+    "key": "LNS14000000",
+    "review": "match"
+  },
+  "fred:Y001RX1Q020SBEA": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "intellectual property investment",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "Y001RX",
+    "review": "match"
+  },
+  "fred:Y033RX1Q020SBEA": {
+    "agency": "bea",
+    "feed": "BEA",
+    "fields": {
+      "annualization": "annual_rate",
+      "concept": "machinery and equipment investment",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": "2017",
+      "scalar_unit": 1000000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    },
+    "key": "Y033RX",
+    "review": "match"
+  }
+}

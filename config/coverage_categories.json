@@ -1,0 +1,162 @@
+{
+  "National accounts": [
+    "change in inventories",
+    "compensation of employees",
+    "final domestic demand",
+    "government consumption",
+    "gross domestic product",
+    "gross fixed capital formation",
+    "gross national income",
+    "gross operating surplus",
+    "household disposable income",
+    "household saving rate",
+    "intellectual property investment",
+    "machinery and equipment investment",
+    "nonresidential fixed investment",
+    "private consumption",
+    "real gross value added in agriculture forestry and fishing",
+    "real gross value added in construction",
+    "real gross value added in financial and insurance activities",
+    "real gross value added in information and communication",
+    "real gross value added in manufacturing",
+    "real gross value added in mining and quarrying",
+    "real gross value added in wholesale and retail trade",
+    "residential fixed investment"
+  ],
+  "Prices": [
+    "GDP deflator",
+    "consumer price index",
+    "core consumer price index",
+    "energy consumer price index",
+    "food consumer price index",
+    "goods consumer price index",
+    "private consumption deflator",
+    "producer price index",
+    "services consumer price index"
+  ],
+  "Labor market": [
+    "average earnings or average wages",
+    "employment",
+    "employment in agriculture forestry and fishing",
+    "employment in construction",
+    "employment in financial and insurance activities",
+    "employment in information and communication",
+    "employment in manufacturing",
+    "employment in mining and quarrying",
+    "employment in wholesale and retail trade",
+    "employment-to-population ratio",
+    "job vacancies",
+    "labour cost index or unit labour cost",
+    "labour force",
+    "labour force participation rate",
+    "unemployment",
+    "unemployment rate"
+  ],
+  "Production & retail": [
+    "industrial production index",
+    "manufacturing production index",
+    "mining production index",
+    "retail sales",
+    "retail sales volume index",
+    "utilities production index"
+  ],
+  "International trade": [
+    "domestic value added in foreign gross exports as a share of total gross exports",
+    "export price index",
+    "exports of goods and services",
+    "foreign value added share of gross exports",
+    "import price index",
+    "imports of goods and services",
+    "merchandise exports",
+    "merchandise imports"
+  ],
+  "Balance of payments & reserves": [
+    "capital account balance",
+    "contingent short-term foreign currency drains",
+    "current account balance",
+    "direct investment net incurrence of liabilities",
+    "financial account balance",
+    "official reserve assets",
+    "official reserve assets in convertible foreign currency deposits",
+    "official reserve assets in gold",
+    "predetermined short-term foreign currency drains on loans securities and deposits",
+    "total external assets",
+    "total external liabilities",
+    "total reserves including gold at market value"
+  ],
+  "Government finances": [
+    "credit to general government as a share of GDP",
+    "debt securities outstanding, general government, all markets",
+    "debt securities outstanding, general government, domestic market",
+    "debt securities outstanding, general government, international markets",
+    "general government expenditure",
+    "general government gross debt at market value",
+    "general government net debt as a share of GDP",
+    "general government net lending or borrowing",
+    "general government revenue"
+  ],
+  "Business & consumer surveys": [
+    "business confidence indicator",
+    "composite leading indicator",
+    "consumer confidence indicator",
+    "consumer confidence survey balance",
+    "consumer expectations for the economy",
+    "manufacturing business confidence survey balance",
+    "manufacturing production expectations"
+  ],
+  "Productivity": [
+    "employment-based unit labour cost index",
+    "real GDP per hour worked",
+    "real GDP per person employed index"
+  ],
+  "Exchange rates": [
+    "national currency units per US dollar",
+    "real effective exchange rate"
+  ],
+  "Interest rates": [],
+  "Government yields": [],
+  "Property prices": [
+    "commercial property price index",
+    "house price-to-income ratio index",
+    "house price-to-rent ratio index",
+    "nominal house price index",
+    "nominal residential property price index",
+    "real house price index",
+    "real residential property price index",
+    "residential property price index",
+    "residential rent price index"
+  ],
+  "Money & credit": [
+    "broad money",
+    "credit to households as a share of GDP",
+    "credit to non-financial corporations as a share of GDP",
+    "depository corporations claims on the private sector",
+    "household sector debt service ratio",
+    "loans to non-financial corporations",
+    "non-financial corporations debt service ratio",
+    "private non-financial sector credit-to-GDP gap",
+    "private non-financial sector debt service ratio"
+  ],
+  "Banking": [
+    "bank nonperforming loans to total gross loans",
+    "bank regulatory capital to risk-weighted assets",
+    "bank return on assets",
+    "bank return on equity",
+    "consolidated bank international claims on an immediate counterparty basis",
+    "cross-border bank claims, FX- and break-adjusted change",
+    "cross-border bank claims, outstanding",
+    "cross-border bank liabilities, FX- and break-adjusted change",
+    "cross-border bank liabilities, outstanding"
+  ],
+  "Debt securities": [
+    "debt securities outstanding, all issuers, all markets",
+    "debt securities outstanding, all issuers, domestic market",
+    "debt securities outstanding, all issuers, international markets",
+    "debt securities outstanding, financial corporations, all markets",
+    "debt securities outstanding, financial corporations, domestic market",
+    "debt securities outstanding, financial corporations, international markets",
+    "debt securities outstanding, non-financial corporations, all markets",
+    "debt securities outstanding, non-financial corporations, domestic market",
+    "debt securities outstanding, non-financial corporations, international markets"
+  ]
+}

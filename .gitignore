@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Local client snapshots
+/deployment/
+
+# Local registries, downloaded data, reports and workstation artifacts
+/data/
+/output/
+*.duckdb*
+*.db
+.DS_Store
+*.pem
+*.key
+
+# Local logs and credentials
+*.log
+*.p12
+*.pfx

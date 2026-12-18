@@ -1,0 +1,171 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Conduit • Coverage</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:2.4vw 3vw;background:#f3f6f8;color:#142d40;font:14px system-ui}
+header,nav,.tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between}
+small{color:#087669;font-weight:750;letter-spacing:1.5px}
+h1{font-size:32px;letter-spacing:-1px;margin:6px 0}
+p{line-height:1.55;margin:8px 0 16px}
+.stats{font-size:16px;color:#38556b}
+button,select,input{font:inherit;color:inherit;padding:9px 12px;border:1px solid #ccd9df;background:white;border-radius:6px;cursor:pointer}
+input{cursor:text}
+button:hover,button.active{background:#12384b;color:white}
+nav{border-bottom:1px solid #cfdae2;padding:10px 0}
+.tools{margin:15px 0}
+#count{margin-left:auto}
+#grid{overflow:auto;max-height:63vh;border-radius:8px;border:1px solid #dce4e8;background:white}
+table{border-spacing:0;width:100%;font-variant-numeric:tabular-nums;font-size:13px}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #e1e9ef;white-space:nowrap}
+th{background:#17394c;color:white;position:sticky;top:0;z-index:2;white-space:normal;min-width:82px;font-weight:550;vertical-align:bottom;cursor:pointer}
+td{background:white}
+tr:nth-child(even) td{background:#f7fafc}
+td.left,th.left{text-align:left}
+td.pin,th.pin{position:sticky;left:0;font-weight:700;box-shadow:1px 0 #dae4eb;z-index:1}
+th.pin{z-index:3}
+tr:hover td{box-shadow:inset 0 -2px #168676}
+.go{cursor:pointer}
+.go:hover{outline:2px solid #147568;outline-offset:-2px}
+article{max-width:920px;padding:12px 26px;background:white;margin-top:16px;border-radius:8px}
+article p{line-height:1.7}
+h2{font-size:19px}
+#note{color:#446176}
+ [hidden]{display:none!important}
+
+</style>
+<header>
+  <div><small>CONDUIT &nbsp; / &nbsp; $date</small><h1>Economic data coverage</h1></div>
+  <div class="stats">$countries economies$region · $categories categories · $usable usable series</div>
+</header>
+<p>$complete of $countries ranked economies have data in every category. Of $registered registered series, $empty have no usable observations through $date.</p>
+<nav id="tabs"></nav><section id="panel"><div class="tools"><select id="country" aria-label="Economy"></select><select id="cat" aria-label="Category"></select><input id="find" placeholder="Search rows" aria-label="Search rows"><button id="reset">Reset</button><span id="count"></span><button id="save">Export visible CSV</button></div>
+<p id="note"></p><div id="grid"></div></section>
+<article id="method" hidden><h2>Reading the ranking</h2>
+<p>Each category contributes up to 100 points. The total sums $categories scores, including zeros for missing categories. The mean divides that total by $categories. The Euro area is an unranked comparison. The scores describe the data in the current registry through $date. They do not assess national statistical systems.</p>
+<h2>How a category earns points</h2>
+<p><b>Breadth · 35</b> — 35 × usable series count divided by the largest national count for that category, capped at 35. If only the Euro area has data, use its own count. A series is a registered ID. Variants and parallel sources count separately. Here, excellent breadth means matching the best represented country in this snapshot.</p>
+<p>For each remaining component, take the mean across usable series. Round each component to two decimals and the category sum to one. An empty category earns zero.</p>
+<p><b>History · 25</b> — 1.25 points per elapsed year up to 20 years. Years equal days from first to last eligible observation divided by 365.2425. Spans can contain gaps. Check the point count on Series.</p>
+<p><b>Frequency · 15</b> — Daily 15, auction 12, monthly 12, quarterly 9, semiannual 6 and annual 4. This weighting favors high-frequency monitoring. A well-maintained annual series can still lose points.</p>
+<p><b>Freshness · 25</b> — Measure days since the latest eligible reference date. Award 25 points within 7 days for daily data, 35 for auctions, 75 for monthly, 180 for quarterly, 365 for semiannual and 730 for annual. Reduce linearly to zero at three times the window. Period labels may precede publication. This measures the age of stored periods, not release delays.</p>
+<h2>Dates and exclusions</h2>
+<p>Source file <b>$source</b>. Dates and point counts come from observations, bond_observation and interest_rate_observation. A numeric value or complete target range counts. No dates are filled.</p>
+<p>Last stored includes future observations. $future series extend beyond $date. Scoring excludes later dates and respects the saved latest actual year for $cutoffs series. Other estimates within the cutoff may remain. Median endpoint uses the earlier middle date for even counts. Blank dates mean no eligible observations.</p>
+<h2>Classification choices</h2>
+<p>Each ID belongs to one category. General series use the harmonized concept. National accounts includes industry value added and employee compensation. Prices includes deflators. Trade includes import and export prices. Productivity includes employment-based unit labor cost. Surveys includes the composite leading indicator. Balance of payments includes reserves and external positions.</p>
+<p>Four more categories separate property prices, money and credit, banking, and debt securities. Government borrowing, credit to government and government securities outstanding sit in government finances. Government yields covers the entire bond catalog, including bills. Interest rates covers the rate catalog, including compounded indices. The Series tab gives the exact assignment.</p>
+<p>U2 and XM map to the Euro area. Shared rates and AAA curve proxies are never duplicated across member countries. The ranking can change with weights, registration choices or provider coverage.</p></article>
+<script>
+const data = $data;
+const el = id => document.getElementById(id);
+const country = el('country'), cat = el('cat'), query = el('find'), grid = el('grid');
+let mode = 0, sort = -1, direction = 1, shown = [];
+for (const [select, label, options] of [
+    [country, 'All economies', data[0].slice(1).map(row => row[1]).sort()],
+    [cat, 'All categories', data[0][0].slice(7)]
+]) {
+    select.add(new Option(label, ''));
+    options.forEach(item => select.add(new Option(item, item)));
+}
+
+function go(tab, economy = '', category = '') {
+    mode = tab;
+    country.value = economy;
+    cat.value = category;
+    query.value = '';
+    sort = -1;
+    draw();
+}
+
+['Ranking', 'Category detail', 'Series', 'Method'].forEach((name, i) => {
+    const button = document.createElement('button');
+    button.textContent = name;
+    button.onclick = () => go(i, country.value, i ? cat.value : '');
+    el('tabs').append(button);
+});
+
+function scoreColor(score) {
+    if (!score) return '#e7edf1';
+    if (score < 60) return '#f6debb';
+    if (score < 75) return '#e4f1eb';
+    if (score < 85) return '#a9dfcd';
+    return score < 90 ? '#53b89e' : '#096b61';
+}
+
+function draw() {
+    Array.from(el('tabs').children).forEach((b, i) => b.classList.toggle('active', i === mode));
+    el('method').hidden = mode !== 3;
+    el('panel').hidden = mode === 3;
+    if (mode === 3) return;
+    cat.hidden = mode === 0;
+    el('note').textContent = [
+        'Select a score for its breakdown. Darker green indicates stronger coverage. Gray means no usable series. Scroll right for all scores.',
+        'Select a row to see its series. Years summarize individual spans. Endpoints show when each series ends. Scroll right for frequency counts and score components.',
+        'Last usable excludes future dates and identified projections. Last stored includes them. Points counts usable observations.'
+    ][mode];
+    const [header, ...rows] = data[mode];
+    const economy = header.indexOf('Economy');
+    const search = query.value.toLowerCase();
+    shown = rows.filter(row =>
+        (!country.value || row[economy] === country.value) &&
+        (!mode || !cat.value || row[1] === cat.value) &&
+        row.join(' ').toLowerCase().includes(search)
+    );
+    if (sort >= 0) shown.sort((a, b) => {
+        const x = a[sort], y = b[sort];
+        if (x == null || y == null) return Number(x == null) - Number(y == null);
+        return direction * (x > y ? 1 : x < y ? -1 : 0);
+    });
+    el('count').textContent = shown.length + ' rows';
+    const table = document.createElement('table');
+    for (const [i, row] of [header, ...shown].entries()) {
+        const tr = table.insertRow();
+        if (i && mode === 1) {
+            tr.className = 'go';
+            tr.onclick = () => go(2, row[0], row[1]);
+        }
+        row.forEach((value, j) => {
+            const cell = document.createElement(i ? 'td' : 'th');
+            tr.append(cell);
+            cell.textContent = value ?? '—';
+            if (j === economy) cell.className = 'pin left';
+            else if (['Category','Concept or selection','Frequency','Provider','Series ID'].includes(header[j]))
+                cell.className = 'left';
+            if (!i) {
+                cell.onclick = () => {
+                    direction = sort === j ? -direction : 1;
+                    sort = j;
+                    draw();
+                };
+                if (sort === j) cell.textContent += direction === 1 ? ' ↑' : ' ↓';
+                return;
+            }
+            if ((!mode && j >= 7) || (mode === 1 && j === 2)) {
+                cell.style.background = scoreColor(value);
+                if (value >= 90) cell.style.color = 'white';
+                cell.textContent = value.toFixed(1);
+            }
+            if (!mode && j >= 7) {
+                cell.className = 'go';
+                cell.onclick = () => go(1, row[1], header[j]);
+            }
+        });
+    }
+    grid.replaceChildren(table);
+    grid.scrollTo(0, 0);
+}
+
+country.onchange = cat.onchange = query.oninput = draw;
+el('reset').onclick = () => go(mode);
+el('save').onclick = () => {
+    const csv = [data[mode][0], ...shown].map(row =>
+        row.map(v => '"' + String(v ?? '').replaceAll('"', '""') + '"').join(',')
+    ).join('\r\n');
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(new Blob(['\ufeff' + csv], {type:'text/csv'}));
+    link.download = ['Ranking','Detail','Series'][mode] + '.csv';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 5000);
+};
+draw();
+</script></html>

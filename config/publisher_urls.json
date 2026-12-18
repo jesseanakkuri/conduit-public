@@ -1,0 +1,14 @@
+{
+  "ny": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2018-04-01&endDate={today}",
+  "nyold": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2000-07-01&endDate=2018-03-31",
+  "hist.xlsx": "https://www.newyorkfed.org/medialibrary/media/markets/historical_indicative_sofr_avg_ind_data.xlsx",
+  "rrpd": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2021-09-20&endDate={today}&operationTypes=Reverse%20Repo",
+  "h15new": "https://www.federalreserve.gov/releases/h15/data/FRB_H15_xml.zip",
+  "sales": "https://www.census.gov/retail/mrts/www/mrtssales92-present.xlsx",
+  "wb3": "https://api.worldbank.org/v2/en/indicator/SL.EMP.TOTL.SP.ZS?downloadformat=csv",
+  "imf2": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,QNEA,~/USA.....Q?format=csvfile",
+  "lf": "https://sdmx.oecd.org/public/rest/v1/data/OECD.SDD.TPS,DSD_LFS@DF_IALFS_INDIC,/JPN+NZL.LF+LF_WAP+EMP+EMP_WAP+UNE.._Z.Y._T.Y_GE15._Z.M+Q?format=csvfile",
+  "cp4": "https://sdmx.oecd.org/public/rest/v1/data/OECD.SDD.TPS,DSD_PRICES@DF_PRICES_ALL,1.0/JPN+NZL.M+Q.N.CPI.IX.SERV+GD+CP045_0722+_TXCP01_NRG+CP01.N._Z?format=csvfile",
+  "prod4": "https://sdmx.oecd.org/public/rest/v1/data/OECD.SDD.STES,DSD_STES@DF_INDSERV,4.3/AUS+CAN+NZL+JPN.M+Q.PRVM+TOVM.IX.BTE+C+G47+B.Y._Z._Z.N?format=csvfile",
+  "ulc3": "https://sdmx.oecd.org/public/rest/v1/data/OECD.SDD.TPS,DSD_PDB@DF_PDB_ULC_Q,1.0/JPN+NZL.Q.ULCE._T.IX.V._Z.S.NC?format=csvfile"
+}

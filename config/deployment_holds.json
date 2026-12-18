@@ -1,0 +1,11 @@
+{
+  "oecd:public:OECD.ECO.MPD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES,1.0:CAN.Q.HPI.IX": "Teranet / National Bank",
+  "oecd:public:OECD.ECO.MPD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES,1.0:CAN.Q.HPI_RPI.IX": "Teranet / National Bank",
+  "oecd:public:OECD.ECO.MPD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES,1.0:CAN.Q.HPI_YDH.IX": "Teranet / National Bank",
+  "oecd:public:OECD.ECO.MPD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES,1.0:CAN.Q.RHP.IX": "Teranet / National Bank",
+  "oecd:public:OECD.SDD.STES,DSD_STES@DF_BTS,4.0:USA.Q.BCICP.PB.C.Y._Z._Z.N": "ISM",
+  "oecd:public:OECD.SDD.STES,DSD_STES@DF_CLI,4.1:USA.M.BCICP.IX._Z.AA.IX._Z.H": "ISM",
+  "oecd:public:OECD.SDD.STES,DSD_STES@DF_CLI,4.1:USA.M.CCICP.IX._Z.AA.IX._Z.H": "University of Michigan",
+  "oecd:public:OECD.SDD.STES,DSD_STES@DF_CS,4.0:USA.M.CCICP.PB._Z.Y._Z._Z.N": "University of Michigan",
+  "oecd:public:OECD.SDD.STES,DSD_STES@DF_CS,4.0:USA.M.ES.PB._Z.Y._Z.FT.N": "University of Michigan"
+}

@@ -1,0 +1,648 @@
+{
+  "fred:AUSPROINDQISMEI": {
+    "code": "AUSPROINDQISMEI",
+    "review": "review differences",
+    "key": "AUS.Q.PRVM.IX.BTE.Y._Z._Z.N",
+    "agency": "oecd",
+    "feed": "prod4",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "industrial production index",
+      "frequency": "quarterly",
+      "geography": "Australia",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    }
+  },
+  "fred:AUSPROMANQISMEI": {
+    "code": "AUSPROMANQISMEI",
+    "review": "review differences",
+    "key": "AUS.Q.PRVM.IX.C.Y._Z._Z.N",
+    "agency": "oecd",
+    "feed": "prod4",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "manufacturing production index",
+      "frequency": "quarterly",
+      "geography": "Australia",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    }
+  },
+  "fred:CANPROINDMISMEI": {
+    "code": "CANPROINDMISMEI",
+    "review": "review differences",
+    "key": "CAN.M.PRVM.IX.BTE.Y._Z._Z.N",
+    "agency": "oecd",
+    "feed": "prod4",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "industrial production index",
+      "frequency": "monthly",
+      "geography": "Canada",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    }
+  },
+  "fred:CANPROMANMISMEI": {
+    "code": "CANPROMANMISMEI",
+    "review": "review differences",
+    "key": "CAN.M.PRVM.IX.C.Y._Z._Z.N",
+    "agency": "oecd",
+    "feed": "prod4",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "manufacturing production index",
+      "frequency": "monthly",
+      "geography": "Canada",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    }
+  },
+  "fred:CSUSHPINSA": {
+    "code": "CSUSHPINSA",
+    "review": "hold",
+    "key": "National NSA index. Permission unresolved"
+  },
+  "US.fred.overnight.EFFR": {
+    "code": "EFFR",
+    "review": "match",
+    "key": "EFFR.percentRate + H15 RIFSPFF_N.B (2002-02-18)",
+    "agency": "nyfed",
+    "feed": "ny"
+  },
+  "fred:JPNCPGRGO01IXOBM": {
+    "code": "JPNCPGRGO01IXOBM",
+    "review": "match",
+    "key": "JPN.M.N.CPI.IX.GD.N._Z",
+    "agency": "oecd",
+    "feed": "cp4",
+    "fields": {
+      "annualization": null,
+      "concept": "goods consumer price index",
+      "frequency": "monthly",
+      "geography": "Japan",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    }
+  },
+  "fred:JPNCPGRSE01IXOBM": {
+    "code": "JPNCPGRSE01IXOBM",
+    "review": "match",
+    "key": "JPN.M.N.CPI.IX.SERV.N._Z",
+    "agency": "oecd",
+    "feed": "cp4",
+    "fields": {
+      "annualization": null,
+      "concept": "services consumer price index",
+      "frequency": "monthly",
+      "geography": "Japan",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    }
+  },
+  "fred:JPNCPIENGMINMEI": {
+    "code": "JPNCPIENGMINMEI",
+    "review": "match",
+    "key": "JPN.M.N.CPI.IX.CP045_0722.N._Z",
+    "agency": "oecd",
+    "feed": "cp4",
+    "fields": {
+      "annualization": null,
+      "concept": "energy consumer price index",
+      "frequency": "monthly",
+      "geography": "Japan",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    }
+  },
+  "fred:JPNCPIFODMINMEI": {
+    "code": "JPNCPIFODMINMEI",
+    "review": "successor",
+    "key": "JPN.M.N.CPI.IX.CP01.N._Z",
+    "agency": "oecd",
+    "feed": "cp4",
+    "fields": {
+      "annualization": null,
+      "concept": "food consumer price index",
+      "frequency": "monthly",
+      "geography": "Japan",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    }
+  },
+  "fred:JPNPRMITO01IXOBSAM": {
+    "code": "JPNPRMITO01IXOBSAM",
+    "review": "hold",
+    "key": "Japan mining PRMITO01 IXOBSA"
+  },
+  "fred:JPNPROMANMISMEI": {
+    "code": "JPNPROMANMISMEI",
+    "review": "review differences",
+    "key": "JPN.M.PRVM.IX.C.Y._Z._Z.N",
+    "agency": "oecd",
+    "feed": "prod4",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "manufacturing production index",
+      "frequency": "monthly",
+      "geography": "Japan",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    }
+  },
+  "fred:JPNSARTMISMEI": {
+    "code": "JPNSARTMISMEI",
+    "review": "review differences",
+    "key": "JPN.M.TOVM.IX.G47.Y._Z._Z.N",
+    "agency": "oecd",
+    "feed": "prod4",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "retail sales volume index",
+      "frequency": "monthly",
+      "geography": "Japan",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    }
+  },
+  "fred:LFACTTTTJPM647S": {
+    "code": "LFACTTTTJPM647S",
+    "review": "match",
+    "key": "JPN.LF.PS._Z.Y._T.Y_GE15._Z.M",
+    "agency": "oecd",
+    "feed": "lf",
+    "fields": {
+      "annualization": null,
+      "concept": "labour force",
+      "frequency": "monthly",
+      "geography": "Japan",
+      "measure_type": "level",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "number"
+    }
+  },
+  "fred:LFACTTTTNZQ647S": {
+    "code": "LFACTTTTNZQ647S",
+    "review": "match",
+    "key": "NZL.LF.PS._Z.Y._T.Y_GE15._Z.Q",
+    "agency": "oecd",
+    "feed": "lf",
+    "fields": {
+      "annualization": null,
+      "concept": "labour force",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "level",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "number"
+    }
+  },
+  "fred:LFEMTTTTNZQ647S": {
+    "code": "LFEMTTTTNZQ647S",
+    "review": "match",
+    "key": "NZL.EMP.PS._Z.Y._T.Y_GE15._Z.Q",
+    "agency": "oecd",
+    "feed": "lf",
+    "fields": {
+      "annualization": null,
+      "concept": "employment",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "level",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "number"
+    }
+  },
+  "fred:LFUNTTTTNZQ647S": {
+    "code": "LFUNTTTTNZQ647S",
+    "review": "match",
+    "key": "NZL.UNE.PS._Z.Y._T.Y_GE15._Z.Q",
+    "agency": "oecd",
+    "feed": "lf",
+    "fields": {
+      "annualization": null,
+      "concept": "unemployment",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "level",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "number"
+    }
+  },
+  "fred:LRACTTTTJPM156S": {
+    "code": "LRACTTTTJPM156S",
+    "review": "match",
+    "key": "JPN.LF_WAP.PT_WAP_SUB._Z.Y._T.Y_GE15._Z.M",
+    "agency": "oecd",
+    "feed": "lf",
+    "fields": {
+      "annualization": null,
+      "concept": "labour force participation rate",
+      "frequency": "monthly",
+      "geography": "Japan",
+      "measure_type": "rate",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "percent"
+    }
+  },
+  "fred:LRACTTTTNZQ156S": {
+    "code": "LRACTTTTNZQ156S",
+    "review": "match",
+    "key": "NZL.LF_WAP.PT_WAP_SUB._Z.Y._T.Y_GE15._Z.Q",
+    "agency": "oecd",
+    "feed": "lf",
+    "fields": {
+      "annualization": null,
+      "concept": "labour force participation rate",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "rate",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "percent"
+    }
+  },
+  "fred:LREMTTTTNZQ156S": {
+    "code": "LREMTTTTNZQ156S",
+    "review": "match",
+    "key": "NZL.EMP_WAP.PT_WAP_SUB._Z.Y._T.Y_GE15._Z.Q",
+    "agency": "oecd",
+    "feed": "lf",
+    "fields": {
+      "annualization": null,
+      "concept": "employment-to-population ratio",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "rate",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "percent"
+    }
+  },
+  "fred:NFIRSAXDCUSQ": {
+    "code": "NFIRSAXDCUSQ",
+    "review": "review differences",
+    "key": "QNEA USA.P51G.Q.SA.XDC.Q / 1e6",
+    "agency": "imf",
+    "feed": "imf2",
+    "fields": {
+      "annualization": null,
+      "concept": "gross fixed capital formation",
+      "frequency": "quarterly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "real",
+      "reference_period": null,
+      "scalar_unit": 1000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    }
+  },
+  "fred:NZLCPGRGO01IXOBQ": {
+    "code": "NZLCPGRGO01IXOBQ",
+    "review": "match",
+    "key": "NZL.Q.N.CPI.IX.GD.N._Z",
+    "agency": "oecd",
+    "feed": "cp4",
+    "fields": {
+      "annualization": null,
+      "concept": "goods consumer price index",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    }
+  },
+  "fred:NZLCPGRSE01IXOBQ": {
+    "code": "NZLCPGRSE01IXOBQ",
+    "review": "match",
+    "key": "NZL.Q.N.CPI.IX.SERV.N._Z",
+    "agency": "oecd",
+    "feed": "cp4",
+    "fields": {
+      "annualization": null,
+      "concept": "services consumer price index",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    }
+  },
+  "fred:NZLCPICORQINMEI": {
+    "code": "NZLCPICORQINMEI",
+    "review": "match",
+    "key": "NZL.Q.N.CPI.IX._TXCP01_NRG.N._Z",
+    "agency": "oecd",
+    "feed": "cp4",
+    "fields": {
+      "annualization": null,
+      "concept": "core consumer price index",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    }
+  },
+  "fred:NZLCPIENGQINMEI": {
+    "code": "NZLCPIENGQINMEI",
+    "review": "match",
+    "key": "NZL.Q.N.CPI.IX.CP045_0722.N._Z",
+    "agency": "oecd",
+    "feed": "cp4",
+    "fields": {
+      "annualization": null,
+      "concept": "energy consumer price index",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    }
+  },
+  "fred:NZLPROINDQISMEI": {
+    "code": "NZLPROINDQISMEI",
+    "review": "review differences",
+    "key": "NZL.Q.PRVM.IX.BTE.Y._Z._Z.N",
+    "agency": "oecd",
+    "feed": "prod4",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "industrial production index",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    }
+  },
+  "fred:NZLPROMANQISMEI": {
+    "code": "NZLPROMANQISMEI",
+    "review": "review differences",
+    "key": "NZL.Q.PRVM.IX.C.Y._Z._Z.N",
+    "agency": "oecd",
+    "feed": "prod4",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "manufacturing production index",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    }
+  },
+  "fred:NZLSARTQISMEI": {
+    "code": "NZLSARTQISMEI",
+    "review": "review differences",
+    "key": "NZL.Q.TOVM.IX.G47.Y._Z._Z.N",
+    "agency": "oecd",
+    "feed": "prod4",
+    "fields": {
+      "annualization": "not_applicable",
+      "concept": "retail sales volume index",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "index",
+      "price_basis": "real",
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "not_applicable",
+      "unit": "index"
+    }
+  },
+  "fred:PIEATI01NZQ661N": {
+    "code": "PIEATI01NZQ661N",
+    "review": "hold",
+    "key": "New Zealand PPI PIEATI01"
+  },
+  "US.fred.administered.RRPONTSYOFFR": {
+    "code": "RRPONTSYOFFR",
+    "review": "match",
+    "key": "Reverse Repo / Overnight / Treasury / percentOfferingRate",
+    "agency": "nyfed",
+    "feed": "rrpd"
+  },
+  "fred:RSXFS": {
+    "code": "RSXFS",
+    "review": "review differences",
+    "key": "MRTS adjusted Retail sales, total",
+    "agency": "census",
+    "feed": "sales",
+    "fields": {
+      "annualization": "not_annualized",
+      "concept": "retail sales",
+      "frequency": "monthly",
+      "geography": "United States",
+      "measure_type": "level",
+      "price_basis": "nominal",
+      "reference_period": "not_applicable",
+      "scalar_unit": 1000000,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": "flow",
+      "unit": "USD"
+    }
+  },
+  "fred:SLEMPTOTLSPZSHKG": {
+    "code": "SLEMPTOTLSPZSHKG",
+    "review": "match",
+    "key": "SL.EMP.TOTL.SP.ZS HKG",
+    "agency": "world_bank",
+    "feed": "wb3",
+    "fields": {
+      "annualization": null,
+      "concept": "employment-to-population ratio",
+      "frequency": "annual",
+      "geography": "Hong Kong",
+      "measure_type": "rate",
+      "price_basis": null,
+      "reference_period": null,
+      "scalar_unit": 1,
+      "seasonal_adjustment": "not_seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "percent"
+    }
+  },
+  "US.fred.overnight.SOFR": {
+    "code": "SOFR",
+    "review": "match",
+    "key": "SOFR.percentRate",
+    "agency": "nyfed",
+    "feed": "ny"
+  },
+  "US.fred.compounded_average.SOFR_180D": {
+    "code": "SOFR180DAYAVG",
+    "review": "match",
+    "key": "SOFRAI.average180day",
+    "agency": "nyfed",
+    "feed": "ny"
+  },
+  "US.fred.compounded_average.SOFR_30D": {
+    "code": "SOFR30DAYAVG",
+    "review": "match",
+    "key": "SOFRAI.average30day",
+    "agency": "nyfed",
+    "feed": "ny"
+  },
+  "US.fred.compounded_average.SOFR_90D": {
+    "code": "SOFR90DAYAVG",
+    "review": "match",
+    "key": "SOFRAI.average90day",
+    "agency": "nyfed",
+    "feed": "ny"
+  },
+  "US.fred.compounded_index.SOFR": {
+    "code": "SOFRINDEX",
+    "review": "match",
+    "key": "SOFRAI.index",
+    "agency": "nyfed",
+    "feed": "ny"
+  },
+  "fred:ULQEUL01JPQ661S": {
+    "code": "ULQEUL01JPQ661S",
+    "review": "successor",
+    "key": "JPN.Q.ULCE._T.IX.V._Z.S.NC",
+    "agency": "oecd",
+    "feed": "ulc3",
+    "fields": {
+      "annualization": null,
+      "concept": "labour cost index or unit labour cost",
+      "frequency": "quarterly",
+      "geography": "Japan",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "note": "Employment-based unit labour costs"
+  },
+  "fred:ULQEUL01NZQ661S": {
+    "code": "ULQEUL01NZQ661S",
+    "review": "successor",
+    "key": "NZL.Q.ULCE._T.IX.V._Z.S.NC",
+    "agency": "oecd",
+    "feed": "ulc3",
+    "fields": {
+      "annualization": null,
+      "concept": "labour cost index or unit labour cost",
+      "frequency": "quarterly",
+      "geography": "New Zealand",
+      "measure_type": "index",
+      "price_basis": null,
+      "reference_period": "2015",
+      "scalar_unit": 1,
+      "seasonal_adjustment": "seasonally_adjusted",
+      "stock_flow": null,
+      "unit": "index"
+    },
+    "note": "Employment-based unit labour costs"
+  }
+}
