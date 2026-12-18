@@ -19,7 +19,8 @@ are included. Check each provider’s terms before sharing data or snapshots.
 | Find sovereign yields, bill auctions or central bank rates | [Bond and rate catalogs](PROVIDERS.md#bond-and-rate-catalogs) |
 | Search saved general series | [Local search](PROVIDERS.md#search-and-retrieve-saved-series) |
 | Choose a source and download a series | [Provider index](#provider-index) and [live examples](PROVIDERS.md) |
-| Register, refresh or correct a series | [CPI walkthrough](SERIES_WORKFLOW.md) |
+| Refresh after a new release | [Update saved observations](#refresh-after-a-new-release) |
+| Register or correct a series | [CPI walkthrough](SERIES_WORKFLOW.md) |
 | Review gaps in saved metadata | [Review and apply proposals](SERIES_WORKFLOW.md#review-missing-metadata) |
 | Change a connector | [Code map](#code-map) and [agent guide](AGENTS.md) |
 
@@ -117,6 +118,42 @@ Local search works without network access. Its hits contain
 `{"series_id": "fred:CPIAUCSL"}` for the local getters. Live calls need
 the provider request, available on a saved record as `identifier_to_api`.
 Local `members` filter harmonized descriptors. Live `members` select provider dimensions.
+
+## Refresh after a new release
+
+After the provider publishes new data, run this from the repository root.
+Replace `fred:CPIAUCSL` with the exact ID returned by `register()`. You can
+[look up a saved ID](PROVIDERS.md#search-and-retrieve-saved-series) if needed.
+Keep the provider credentials available. This command writes to
+`data/metadata.duckdb`.
+
+```sh
+uv run python - <<'PYTHON'
+from src.database import get_record, open_registry, refresh
+
+sid = "fred:CPIAUCSL"
+with open_registry() as db:
+    before = get_record(db, sid)
+    after = refresh(db, sid)
+    print("Before", before["last_date"], before["last_value"])
+    print("After ", after["last_date"], after["last_value"])
+    print("Downloaded", after["last_downloaded"])
+PYTHON
+```
+
+Conduit reuses the saved provider request. You can skip discovery, metadata
+retrieval and registration. The [refresh transaction](SERIES_WORKFLOW.md#4-download-retrieves-observations-and-refresh-saves-them)
+adds new dates, replaces values for returned dates and keeps dates omitted
+from the response. It leaves the saved definition and descriptors in place.
+
+Check `last_date` against the expected observation period. It identifies the
+latest non-null value. A newer `last_downloaded` alone can mean the provider
+revised earlier periods or has yet to publish the next observation.
+
+Run this on demand or from your own scheduled job. Registration alone
+doesn't schedule updates. For [bonds and interest rates](PROVIDERS.md#bond-and-rate-catalogs),
+use `src.bonds.refresh(db, sid)` or `src.interest_rates.refresh(db, sid)`
+with the ID from that catalog.
 
 ## Provider index
 
